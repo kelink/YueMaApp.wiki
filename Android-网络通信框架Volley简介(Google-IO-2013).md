@@ -41,3 +41,6 @@
 * http://stackoverflow.com/questions/17094718/android-volley-timeout
 * http://blog.csdn.net/dacainiao007/article/details/12617747，
 (这里关于超时时间增长的因子的说法不准确，应该是当第一次连接超时以后，第二次超时时间会变为原来的多少倍，连接超时和读取超时设置为同一个数。)
+
+* Android中关于Volley的使用（八）缓存机制的深入认识
+* http://blog.csdn.net/linmiansheng/article/details/23023573
