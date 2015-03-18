@@ -8,4 +8,5 @@
 * http://blog.csdn.net/leehong2005/article/details/12567757
 * http://blog.csdn.net/guolin_blog/article/details/9255575
 
-http://www.apkbus.com/android-233953-1-1.html
+* GitHub 优秀的 Android 开源项目
+* http://www.apkbus.com/android-233953-1-1.html
